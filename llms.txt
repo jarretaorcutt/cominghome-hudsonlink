@@ -1,0 +1,17 @@
+# Coming Home — Reentry Guides for the Hudson Link Cohort
+
+> Free state-by-state reentry guides for people leaving prison in Connecticut, Massachusetts, Maryland, New York and Texas. Built by Jarret Orcutt as technical assistance to Hudson Link's national reentry cohort.
+
+Each guide is a single page that works offline once loaded. Nothing is collected; plans save only in the reader's own browser.
+
+## Guides
+
+- [Coming Home — A Connecticut Reentry Guide](https://jarretaorcutt.github.io/cominghome-hudsonlink/connecticut/): A free Connecticut reentry guide for people leaving DOC custody: parole and transitional supervision, IDs, HUSKY health coverage, housing, work, Clean Slate record erasure, and resources for six regions from New Haven to Hartford. Built by Jarret Orcutt as technical assistance to Hudson Link's national reentry cohort.
+- [Coming Home — A Massachusetts Reentry Guide](https://jarretaorcutt.github.io/cominghome-hudsonlink/massachusetts/): A free Massachusetts reentry guide: twelve chapters for the 90 days before and after release, college pathways including Tufts, and a statewide directory. Built by Jarret Orcutt as technical assistance to Hudson Link's national reentry cohort.
+- [Coming Home — A Maryland Reentry Guide](https://jarretaorcutt.github.io/cominghome-hudsonlink/maryland/): A free Maryland reentry guide for people leaving DPSCS custody: health, housing, work, education and recovery, with a statewide directory by region. Built by Jarret Orcutt as technical assistance to Hudson Link's national reentry cohort.
+- [Coming Home — A New York Reentry Guide](https://jarretaorcutt.github.io/cominghome-hudsonlink/new-york/): A free New York reentry guide for people leaving DOCCS custody: parole, pre-release Medicaid, IDs, housing and work, with resources for seven regions. Built by Jarret Orcutt as technical assistance to Hudson Link's national reentry cohort.
+- [Coming Home — A Texas Reentry Guide](https://jarretaorcutt.github.io/cominghome-hudsonlink/texas/): A free Texas reentry guide for people leaving TDCJ custody: parole, IDs, housing and work, with resources for seven regions from El Paso to the Gulf Coast. Built by Jarret Orcutt as technical assistance to Hudson Link's national reentry cohort.
+
+## Author
+
+Jarret Orcutt, independent; this site is technical assistance to Hudson Link's national reentry cohort. https://www.linkedin.com/in/jarret-orcutt

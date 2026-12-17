@@ -1,0 +1,28 @@
+{
+ "name": "Coming Home \u2014 Reentry Guides for the Hudson Link Cohort",
+ "short_name": "Coming Home",
+ "description": "Free state-by-state reentry guides for people leaving prison in Connecticut, Massachusetts, Maryland, New York and Texas. Built by Jarret Orcutt as technical assistance to Hudson Link's national reentry cohort.",
+ "start_url": "https://jarretaorcutt.github.io/cominghome-hudsonlink/",
+ "scope": "https://jarretaorcutt.github.io/cominghome-hudsonlink/",
+ "display": "standalone",
+ "background_color": "#F5F2F4",
+ "theme_color": "#4E0E2A",
+ "icons": [
+  {
+   "src": "https://jarretaorcutt.github.io/cominghome-hudsonlink/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "https://jarretaorcutt.github.io/cominghome-hudsonlink/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "https://jarretaorcutt.github.io/cominghome-hudsonlink/icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}

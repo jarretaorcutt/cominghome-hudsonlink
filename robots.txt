@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jarretaorcutt.github.io/cominghome-hudsonlink/sitemap.xml
